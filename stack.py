@@ -1,0 +1,10 @@
+n=[]
+n.append(20)
+n.append(37)
+n.append(12)
+n.append(6)
+print(n)
+top=-1
+print(n[top])
+n.pop()
+print(n)
