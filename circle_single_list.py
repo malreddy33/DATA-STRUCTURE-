@@ -12,7 +12,6 @@ def traverse(head, laps=2):
     count=0
     while count < total_steps:
         print(currentnode.data,end="->")
-
         currentnode = currentnode.next
         count +=1
             
